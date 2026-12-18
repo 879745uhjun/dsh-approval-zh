@@ -142,6 +142,7 @@ export function apply(ctx, input) {
       () =>
         scope.webServer.register({
           kind: 'exact',
+          auth: 'anonymous', auth: 'anonymous',
           path: SELFTEST_ROUTE,
           handler: createSelfTestHandler({ selfTest }),
         }),
